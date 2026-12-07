@@ -2,7 +2,7 @@
 
 ## Overview
 
-This Tableau project explores patterns in **Titanic passenger survival, ticket fares, and embarkation ports**. Using two visualizations, it compares passenger counts and fare totals across embarkation ports.
+This Tableau project explores patterns in **Titanic passenger survival, ticket fares, and embarkation ports**. Using three visualizations, it compares passenger counts, fare totals, and survival outcomes across embarkation ports.
 
 ## Visualizations
 
@@ -17,6 +17,12 @@ Southampton (S) was the main embarkation port, with 644 passengers, compared wit
 The sum of passenger fares was highest at Southampton (about 17,439), followed by Cherbourg (about 10,072) and Queenstown (about 1,022).
 
 ![Total Fare Revenue by Port](figures/total_fare_revenue_by_port.png)
+
+### 3. Survival by Embarkation Port
+
+This chart compares the numbers of survivors and non-survivors from each port. Southampton had the most passengers overall, while Cherbourg showed a higher share of survivors.
+
+![Survival by Embarkation Port](figures/survival_by_embarkation_port.png)
 
 ## Key Findings
 
