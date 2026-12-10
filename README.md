@@ -8,7 +8,7 @@ This Tableau project explores patterns in **Titanic passenger survival, ticket f
 
 ### 1. Passengers by Embarkation Port
 
-Southampton (S) was the main embarkation port, with 644 passengers, compared with 168 from Cherbourg (C) and 77 from Queenstown (Q).
+Southampton (S) was the main embarkation port, with 644 passengers, in comparison with 168 from Cherbourg (C) and 77 from Queenstown (Q).
 
 ![Passengers by Embarkation Port](figures/passengers_by_embarkation_port.png)
 
